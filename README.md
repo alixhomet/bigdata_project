@@ -2,7 +2,7 @@
 
 ## Authors
 - MONOURY-HOMET Alix
-- NOM Prénom
+- SIEWE CHEBEUSSIN Jacky 
 
 ## Prerequisites
 - Compte Onyxia + service vscode-pyspark
